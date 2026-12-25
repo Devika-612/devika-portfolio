@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Italianno&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #F7F4FF;
+  background: #0D0B14;
+
+  --background: #0D0B14;
+  --background-secondary: #15111F;
+  --lavender: #B9A0F5;
+  --light-lavender: #D9C9FF;
+  --purple: #8B6ED5;
+  --white: #F7F4FF;
+  --grey: #A8A1B5;
+  --card: #1B1726;
+  --font-script: 'Italianno', cursive;
+  --font-body: 'DM Sans', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--white);
+  overflow-x: hidden;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--lavender);
+  color: var(--background);
+}
+
+.constellation-star {
+  animation: starTwinkle 3s ease-in-out infinite alternate;
+}
+
+@keyframes starTwinkle {
+  from {
+    opacity: 0.25;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* FLOATING PORTFOLIO CARDS */
+
+.portfolio-float-card {
+  position: relative;
+  width: 190px;
+  min-height: 125px;
+  padding: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(185, 160, 245, 0.2);
+  border-radius: 18px;
+  background: rgba(27, 23, 38, 0.72);
+  backdrop-filter: blur(18px);
+  transition: all 0.35s ease;
+}
+
+.portfolio-float-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(217, 201, 255, 0.6);
+  box-shadow: 0 12px 40px rgba(139, 110, 213, 0.15);
+}
+
+.card-label {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #A8A1B5;
+}
+
+.card-title {
+  margin-top: 12px;
+  font-size: 17px;
+  color: #D9C9FF;
+  font-weight: 500;
+}
+
+.card-description {
+  margin-top: 5px;
+  font-size: 11px;
+  line-height: 1.6;
+  color: #A8A1B5;
+}
+
+.card-symbol {
+  position: absolute;
+  right: 15px;
+  top: 13px;
+  font-size: 19px;
+  color: rgba(185, 160, 245, 0.55);
+}
+
+/* CONSTELLATION TWINKLING */
+
+.constellation-star {
+  animation: starTwinkle 3s ease-in-out infinite alternate;
+}
+
+@keyframes starTwinkle {
+  from {
+    opacity: 0.25;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .portfolio-float-card,
+  .constellation-star {
+    animation: none;
+    transition: none;
+  }
+}

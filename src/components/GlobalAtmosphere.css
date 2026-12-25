@@ -1,0 +1,137 @@
+/* GLOBAL BACKGROUND */
+
+.global-atmosphere {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background: transparent;
+}
+
+/* CONSTELLATION LAYER */
+
+.global-constellation-layer {
+  position: absolute;
+  inset: -4%;
+  width: 108%;
+  height: 108%;
+  will-change: transform;
+}
+
+.global-constellation-svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.global-constellation-lines polyline {
+  fill: none;
+  stroke: rgba(185, 160, 245, 0.3);
+  stroke-width: 1.15;
+  stroke-dasharray: 3 8;
+  animation: globalLineGlow 7s ease-in-out infinite alternate;
+}
+
+.global-star {
+  fill: #D9C9FF;
+  opacity: 0.4;
+  filter: drop-shadow(0 0 5px rgba(185, 160, 245, 0.9));
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: globalStarTwinkle 3.5s ease-in-out infinite alternate;
+}
+
+/* SHOOTING STARS */
+
+.global-shooting-star {
+  position: absolute;
+  z-index: 2;
+  width: 165px;
+  height: 3px;
+  transform-origin: left center;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+.global-shooting-star span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(185, 160, 245, 0.25) 30%,
+    #B9A0F5 70%,
+    #FFFFFF 100%
+  );
+
+  box-shadow:
+    0 0 8px rgba(217, 201, 255, 0.9),
+    0 0 18px rgba(185, 160, 245, 0.7),
+    0 0 30px rgba(139, 110, 213, 0.35);
+}
+
+/* ANIMATIONS */
+
+@keyframes globalStarTwinkle {
+  0% {
+    opacity: 0.2;
+    transform: scale(0.65);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1.5);
+  }
+}
+
+@keyframes globalLineGlow {
+  from {
+    opacity: 0.25;
+  }
+
+  to {
+    opacity: 0.85;
+  }
+}
+
+/* ROOT AND BACKGROUND */
+
+#root {
+  position: relative;
+  min-height: 100vh;
+  isolation: isolate;
+}
+
+body {
+  background: #0D0B14;
+}
+
+.app-shell {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  background: transparent;
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .global-star,
+  .global-constellation-lines polyline {
+    animation: none;
+  }
+
+  .global-constellation-layer {
+    transform: none !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .global-shooting-star {
+    width: 110px;
+  }
+}

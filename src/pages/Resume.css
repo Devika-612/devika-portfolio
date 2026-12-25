@@ -1,0 +1,260 @@
+.resume-page {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  color: #F7F4FF;
+  background: transparent;
+  overflow: hidden;
+}
+
+.resume-intro {
+  min-height: 58vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 150px 24px 65px;
+}
+
+.resume-intro > div {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.resume-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  color: #B9A0F5;
+  font-size: 11px;
+  letter-spacing: 4px;
+  font-weight: 600;
+  margin-bottom: 28px;
+}
+
+.resume-label span {
+  width: 32px;
+  height: 1px;
+  background: #8B6ED5;
+}
+
+.resume-intro h1 {
+  font-size: clamp(3.5rem, 8vw, 6rem);
+  line-height: 1.1;
+  font-weight: 600;
+  letter-spacing: -3px;
+  margin-bottom: 28px;
+}
+
+.resume-intro h1 span,
+.resume-ending h2 span {
+  color: #B9A0F5;
+}
+
+.resume-intro-text {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #A8A1B5;
+  font-size: 16px;
+  line-height: 2;
+}
+
+/* ACTION BUTTONS */
+
+.resume-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px 24px 90px;
+}
+
+.resume-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  padding: 15px 26px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.35s ease;
+}
+
+.resume-button.primary {
+  color: #0D0B14;
+  background: #B9A0F5;
+  border: 1px solid #B9A0F5;
+}
+
+.resume-button.secondary {
+  color: #D9C9FF;
+  background: rgba(185, 160, 245, 0.07);
+  border: 1px solid rgba(185, 160, 245, 0.35);
+}
+
+.resume-button:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(139, 110, 213, 0.25);
+}
+
+.resume-button.primary:hover {
+  background: #D9C9FF;
+}
+
+/* PREVIEW */
+
+.resume-preview-section {
+  width: min(1050px, 90%);
+  margin: 0 auto;
+  padding: 35px 0 130px;
+}
+
+.resume-preview-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.resume-preview-heading > svg {
+  color: #B9A0F5;
+  margin: 0 auto 18px;
+}
+
+.resume-preview-heading h2 {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.resume-preview-heading p {
+  color: #A8A1B5;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.resume-preview-card {
+  overflow: hidden;
+  border-radius: 18px;
+  border: 1px solid rgba(185, 160, 245, 0.25);
+  background: #15111F;
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.35);
+  transition: border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.resume-preview-card:hover {
+  border-color: rgba(185, 160, 245, 0.6);
+  box-shadow: 0 20px 70px rgba(139, 110, 213, 0.15);
+}
+
+.resume-pdf {
+  display: block;
+  width: 100%;
+  height: 950px;
+  border: none;
+  background: #fff;
+}
+
+.resume-preview-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px;
+  color: #B9A0F5;
+  font-size: 13px;
+}
+
+/* CLOSING */
+
+.resume-ending {
+  padding: 100px 24px 130px;
+  text-align: center;
+}
+
+.resume-ending > div {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.resume-ending h2 {
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  line-height: 1.35;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.resume-ending > div > p:last-child {
+  color: #A8A1B5;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .resume-intro {
+    min-height: 50vh;
+    padding-top: 125px;
+  }
+
+  .resume-intro h1 {
+    letter-spacing: -1.5px;
+  }
+
+  .resume-intro-text {
+    font-size: 14px;
+  }
+
+  .resume-actions {
+    gap: 14px;
+    padding-bottom: 65px;
+  }
+
+  .resume-button {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .resume-preview-section {
+    width: 94%;
+    padding-bottom: 85px;
+  }
+
+  .resume-pdf {
+    height: 650px;
+  }
+
+  .resume-ending {
+    padding: 75px 22px 90px;
+  }
+}
+
+@media (max-width: 480px) {
+  .resume-label {
+    font-size: 9px;
+    letter-spacing: 2px;
+    gap: 8px;
+  }
+
+  .resume-label span {
+    width: 20px;
+  }
+
+  .resume-pdf {
+    height: 500px;
+  }
+
+  .resume-preview-footer {
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .resume-button,
+  .resume-preview-card {
+    transition: none;
+  }
+}

@@ -1,0 +1,566 @@
+/* =========================================
+   MAIN PAGE
+========================================= */
+
+.skills-page {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  isolation: isolate;
+  background: transparent;
+  color: #F7F4FF;
+  text-align: center;
+}
+
+.skills-content {
+  position: relative;
+  z-index: 2;
+}
+
+
+/* =========================================
+   BACKGROUND GLOWS
+========================================= */
+
+.skills-page::before {
+  content: "";
+  position: absolute;
+  top: 650px;
+  left: -200px;
+  z-index: 0;
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  background: rgba(139, 110, 213, 0.08);
+  filter: blur(130px);
+  pointer-events: none;
+}
+
+.skills-page::after {
+  content: "";
+  position: absolute;
+  top: 1500px;
+  right: -180px;
+  z-index: 0;
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  background: rgba(139, 110, 213, 0.07);
+  filter: blur(130px);
+  pointer-events: none;
+}
+
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.skills-intro {
+  position: relative;
+  padding: 135px 24px 105px;
+}
+
+.skills-intro-inner {
+  max-width: 950px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.skills-eyebrow {
+  color: #B9A0F5;
+  font-size: 10px;
+  letter-spacing: 0.35em;
+  line-height: 1.8;
+}
+
+.skills-intro h1 {
+  margin: 32px 0 0;
+  font-size: clamp(48px, 7vw, 82px);
+  font-weight: 300;
+  line-height: 1.2;
+  letter-spacing: -0.045em;
+}
+
+.skills-intro h1 span {
+  color: #B9A0F5;
+}
+
+.skills-intro-description {
+  max-width: 690px;
+  margin: 27px auto 0;
+  color: #A8A1B5;
+  font-size: 15px;
+  line-height: 2;
+}
+
+.skills-intro-decoration {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 30px;
+  color: #827A91;
+  font-size: 9px;
+  letter-spacing: 0.24em;
+}
+
+.skills-intro-decoration span {
+  width: 25px;
+  height: 1px;
+  background: #8B6ED5;
+}
+
+
+/* =========================================
+   SKILLS SECTION
+========================================= */
+
+.skills-section {
+  position: relative;
+  padding: 100px 6% 110px;
+  border-top: 1px solid rgba(185, 160, 245, 0.12);
+}
+
+.skills-heading {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.skills-heading h2 {
+  margin: 20px 0 0;
+  font-size: clamp(36px, 5vw, 55px);
+  font-weight: 300;
+  line-height: 1.3;
+}
+
+.skills-heading h2 span {
+  color: #B9A0F5;
+}
+
+.skills-heading > p:last-child {
+  max-width: 590px;
+  margin: 20px auto 0;
+  color: #A8A1B5;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+
+/* =========================================
+   SKILL CARDS
+========================================= */
+
+.skills-grid {
+  width: 100%;
+  max-width: 1120px;
+  margin: 65px auto 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  align-items: stretch;
+}
+
+.skills-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  min-height: 365px;
+  padding: 36px 32px;
+  overflow: hidden;
+  border: 1px solid rgba(185, 160, 245, 0.18);
+  border-radius: 25px;
+  background: linear-gradient(
+    145deg,
+    rgba(27, 23, 38, 0.96),
+    rgba(17, 14, 25, 0.97)
+  );
+  text-align: center;
+  transition:
+    border-color 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.skills-card::before {
+  content: "";
+  position: absolute;
+  top: -120px;
+  right: -100px;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: rgba(139, 110, 213, 0);
+  filter: blur(80px);
+  transition: background 0.6s ease;
+  pointer-events: none;
+}
+
+.skills-card:hover {
+  border-color: rgba(185, 160, 245, 0.55);
+  box-shadow: 0 20px 65px rgba(139, 110, 213, 0.12);
+}
+
+.skills-card:hover::before {
+  background: rgba(139, 110, 213, 0.2);
+}
+
+
+/* Card header */
+
+.skills-card-top {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.skills-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  border: 1px solid rgba(185, 160, 245, 0.23);
+  border-radius: 17px;
+  background: rgba(185, 160, 245, 0.1);
+  color: #B9A0F5;
+  transition: transform 0.4s ease;
+}
+
+.skills-card:hover .skills-icon {
+  transform: rotate(7deg) scale(1.08);
+}
+
+.skills-number {
+  color: #777184;
+  font-size: 12px;
+  letter-spacing: 0.15em;
+}
+
+.skills-card h3 {
+  position: relative;
+  margin: 25px 0 0;
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 1.4;
+}
+
+.skills-card-description {
+  position: relative;
+  max-width: 440px;
+  margin: 13px auto 0;
+  color: #A8A1B5;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+
+/* =========================================
+   TECHNOLOGY CHIPS
+========================================= */
+
+.skills-list {
+  position: relative;
+  width: 100%;
+  margin-top: 27px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+}
+
+.skill-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 19px;
+  border: 1px solid rgba(185, 160, 245, 0.2);
+  border-radius: 30px;
+  background: rgba(185, 160, 245, 0.07);
+  color: #D9C9FF;
+  font-size: 12px;
+  letter-spacing: 0.03em;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.skill-chip:hover {
+  transform: translateY(-4px);
+  border-color: #B9A0F5;
+  background: rgba(185, 160, 245, 0.15);
+  box-shadow: 0 8px 25px rgba(139, 110, 213, 0.12);
+}
+
+
+/* Decorative line */
+
+.skills-card-decoration {
+  position: relative;
+  width: 100%;
+  margin-top: auto;
+  padding-top: 30px;
+}
+
+.skills-card-decoration span {
+  display: block;
+  width: 42px;
+  height: 1px;
+  margin: 0 auto;
+  background: rgba(185, 160, 245, 0.5);
+  transition: width 0.4s ease;
+}
+
+.skills-card:hover .skills-card-decoration span {
+  width: 85px;
+}
+
+
+/* =========================================
+   LEARNING PHILOSOPHY
+========================================= */
+
+.skills-philosophy {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 410px;
+  padding: 105px 24px;
+  overflow: hidden;
+  border-top: 1px solid rgba(185, 160, 245, 0.12);
+}
+
+.skills-philosophy::before {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: rgba(139, 110, 213, 0.09);
+  filter: blur(130px);
+  pointer-events: none;
+}
+
+.skills-philosophy-inner {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.skills-philosophy h2 {
+  margin: 28px 0 0;
+  font-size: clamp(30px, 5vw, 54px);
+  font-weight: 300;
+  line-height: 1.55;
+}
+
+.skills-philosophy h2 span {
+  color: #B9A0F5;
+}
+
+.skills-philosophy-inner > p:last-child {
+  margin-top: 24px;
+  color: #A8A1B5;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+
+/* =========================================
+   PROJECTS & EXPERIENCE NAVIGATION
+========================================= */
+
+.skills-experience-link {
+  position: relative;
+  width: 100%;
+  max-width: 760px;
+  margin: 75px auto 0;
+  padding: 38px 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border: 1px solid rgba(185, 160, 245, 0.16);
+  border-radius: 24px;
+  background: rgba(27, 23, 38, 0.65);
+  transition: all 0.4s ease;
+}
+
+.skills-experience-link:hover {
+  border-color: rgba(185, 160, 245, 0.5);
+  background: rgba(27, 23, 38, 0.9);
+  box-shadow: 0 15px 55px rgba(139, 110, 213, 0.1);
+}
+
+.skills-experience-link > p {
+  color: #B9A0F5;
+  font-size: 10px;
+  letter-spacing: 0.3em;
+}
+
+.skills-experience-link h3 {
+  margin-top: 20px;
+  font-size: clamp(21px, 3vw, 30px);
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+.skills-experience-link h3 span {
+  color: #B9A0F5;
+}
+
+.skills-experience-link a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 27px;
+  padding: 14px 25px;
+  border-radius: 40px;
+  background: #B9A0F5;
+  color: #0D0B14;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.skills-experience-link a:hover {
+  background: #D9C9FF;
+  transform: translateY(-4px);
+}
+
+.skills-experience-link a svg {
+  transition: transform 0.3s ease;
+}
+
+.skills-experience-link a:hover svg {
+  transform: translate(3px, -3px);
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+  .skills-grid {
+    max-width: 650px;
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .skills-card {
+    min-height: 350px;
+  }
+}
+
+@media (max-width: 640px) {
+  .skills-intro {
+    padding: 115px 22px 85px;
+  }
+
+  .skills-intro-description {
+    font-size: 13px;
+    line-height: 1.9;
+  }
+
+  .skills-intro-decoration {
+    font-size: 8px;
+    letter-spacing: 0.13em;
+    gap: 9px;
+  }
+
+  .skills-section {
+    padding: 80px 22px 90px;
+  }
+
+  .skills-heading h2 {
+    font-size: 36px;
+  }
+
+  .skills-heading > p:last-child {
+    font-size: 13px;
+  }
+
+  .skills-grid {
+    margin-top: 48px;
+    gap: 21px;
+  }
+
+  .skills-card {
+    min-height: 330px;
+    padding: 30px 22px;
+    border-radius: 22px;
+  }
+
+  .skills-card h3 {
+    font-size: 21px;
+  }
+
+  .skills-card-description {
+    font-size: 12px;
+    line-height: 1.9;
+  }
+
+  .skills-list {
+    margin-top: 23px;
+    gap: 9px;
+  }
+
+  .skill-chip {
+    padding: 10px 15px;
+    font-size: 11px;
+  }
+
+  .skills-philosophy {
+    min-height: 360px;
+    padding: 90px 22px;
+  }
+
+  .skills-philosophy h2 {
+    font-size: 30px;
+    line-height: 1.6;
+  }
+
+  .skills-experience-link {
+    margin-top: 50px;
+    padding: 32px 20px;
+  }
+
+  .skills-experience-link h3 {
+    font-size: 22px;
+  }
+}
+
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .skills-card,
+  .skills-icon,
+  .skill-chip,
+  .skills-card-decoration span,
+  .skills-experience-link,
+  .skills-experience-link a {
+    transition: none;
+  }
+}

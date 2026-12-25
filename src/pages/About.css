@@ -1,0 +1,586 @@
+/* =========================================
+   ABOUT PAGE
+========================================= */
+
+.about-page {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  isolation: isolate;
+  background: transparent;
+  color: #F7F4FF;
+  text-align: center;
+}
+
+.about-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.about-intro {
+  position: relative;
+  width: 100%;
+  padding: 95px 24px 110px;
+}
+
+.about-intro-content {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.about-section-label {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  color: #B9A0F5;
+  font-size: 10px;
+  letter-spacing: 0.35em;
+  line-height: 1.8;
+}
+
+.about-section-label span {
+  width: 28px;
+  height: 1px;
+  background: #B9A0F5;
+}
+
+.about-intro h1 {
+  margin: 42px 0 0;
+  font-size: clamp(48px, 7vw, 82px);
+  font-weight: 300;
+  line-height: 1.2;
+  letter-spacing: -0.045em;
+}
+
+.about-intro h1 span {
+  color: #B9A0F5;
+}
+
+.about-intro-description {
+  max-width: 720px;
+  margin: 38px auto 0;
+  color: #A8A1B5;
+  font-size: 17px;
+  line-height: 2;
+}
+
+.about-intro-secondary {
+  max-width: 650px;
+  margin: 24px auto 0;
+  color: #827A91;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.about-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 38px;
+}
+
+.about-primary-button,
+.about-secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px 27px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 13px;
+  transition: all 0.3s ease;
+}
+
+.about-primary-button {
+  background: #B9A0F5;
+  color: #0D0B14;
+}
+
+.about-primary-button:hover {
+  background: #D9C9FF;
+  transform: translateY(-3px);
+}
+
+.about-secondary-button {
+  border: 1px solid rgba(185, 160, 245, 0.3);
+  color: #D9C9FF;
+}
+
+.about-secondary-button:hover {
+  border-color: #B9A0F5;
+  background: #1B1726;
+  transform: translateY(-3px);
+}
+
+/* =========================================
+   PORTRAIT
+========================================= */
+
+.about-portrait {
+  position: relative;
+  width: min(100%, 340px);
+  margin: 75px auto 0;
+}
+
+.about-portrait-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  padding: 9px;
+  border: 1px solid rgba(185, 160, 245, 0.35);
+  border-radius: 28px;
+  background: rgba(27, 23, 38, 0.75);
+  transform: rotate(-2deg);
+  transition: transform 0.6s ease;
+}
+
+.about-portrait:hover .about-portrait-frame {
+  transform: rotate(0deg) scale(1.02);
+}
+
+.about-portrait-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.about-portrait-caption {
+  position: absolute;
+  bottom: -25px;
+  left: 50%;
+  width: max-content;
+  max-width: 90%;
+  padding: 17px 28px;
+  transform: translateX(-50%);
+  border: 1px solid rgba(185, 160, 245, 0.25);
+  border-radius: 15px;
+  background: #1B1726;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+}
+
+.about-portrait-caption span {
+  color: #A8A1B5;
+  font-size: 9px;
+  letter-spacing: 0.25em;
+}
+
+.about-portrait-caption p {
+  margin: 8px 0 0;
+  color: #D9C9FF;
+  font-size: 13px;
+}
+
+/* =========================================
+   GENERAL SECTION SPACING
+========================================= */
+
+.about-section {
+  position: relative;
+  width: 100%;
+  padding: 140px 6%;
+  border-top: 1px solid rgba(185, 160, 245, 0.12);
+}
+
+.about-section-heading {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.about-section-heading h2 {
+  margin: 22px 0 0;
+  font-size: clamp(36px, 5vw, 56px);
+  font-weight: 300;
+  line-height: 1.3;
+  letter-spacing: -0.035em;
+}
+
+.about-section-heading h2 span {
+  color: #B9A0F5;
+}
+
+.about-section-heading > p:last-child {
+  max-width: 620px;
+  margin: 25px auto 0;
+  color: #A8A1B5;
+  font-size: 14px;
+  line-height: 2;
+}
+
+/* =========================================
+   JOURNEY CARDS
+========================================= */
+
+.about-journey-grid {
+  width: 100%;
+  max-width: 1120px;
+  margin: 85px auto 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 38px;
+  align-items: stretch;
+}
+
+/* =========================================
+   COMMON CARD DESIGN
+========================================= */
+
+.about-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-width: 0;
+  min-height: 440px;
+  padding: 48px 35px;
+  overflow: hidden;
+  border: 1px solid rgba(185, 160, 245, 0.18);
+  border-radius: 27px;
+  background: linear-gradient(
+    145deg,
+    rgba(27, 23, 38, 0.96),
+    rgba(17, 14, 25, 0.96)
+  );
+  text-align: center;
+  transition:
+    border-color 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.about-card::before {
+  content: "";
+  position: absolute;
+  top: -130px;
+  right: -100px;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  background: rgba(139, 110, 213, 0);
+  filter: blur(85px);
+  transition: background 0.6s ease;
+  pointer-events: none;
+}
+
+.about-card:hover {
+  border-color: rgba(185, 160, 245, 0.55);
+  box-shadow: 0 20px 70px rgba(139, 110, 213, 0.12);
+}
+
+.about-card:hover::before {
+  background: rgba(139, 110, 213, 0.24);
+}
+
+/* Card icons */
+
+.about-card-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 65px;
+  height: 65px;
+  border: 1px solid rgba(185, 160, 245, 0.22);
+  border-radius: 19px;
+  background: rgba(185, 160, 245, 0.1);
+  color: #B9A0F5;
+}
+
+/* Card typography */
+
+.about-card-label,
+.about-card-number {
+  position: relative;
+  margin: 30px 0 0;
+  color: #9B93A9;
+  font-size: 10px;
+  letter-spacing: 0.27em;
+}
+
+.about-card-title {
+  position: relative;
+  margin: 20px 0 0;
+  color: #F7F4FF;
+  font-size: clamp(21px, 2.2vw, 28px);
+  font-weight: 300;
+  line-height: 1.4;
+}
+
+.about-card-subtitle {
+  position: relative;
+  margin: 18px 0 0;
+  color: #B9A0F5;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.about-card-description {
+  position: relative;
+  max-width: 430px;
+  margin: 25px auto 0;
+  color: #A8A1B5;
+  font-size: 13px;
+  line-height: 2;
+}
+
+/* Card footer */
+
+.about-card-footer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  margin-top: auto;
+  padding-top: 35px;
+  color: #D9C9FF;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.about-card-footer span,
+.about-card-decoration {
+  display: block;
+  width: 48px;
+  height: 1px;
+  background: rgba(185, 160, 245, 0.55);
+  transition: width 0.4s ease;
+}
+
+.about-card:hover .about-card-footer span,
+.about-card:hover .about-card-decoration {
+  width: 90px;
+}
+
+/* =========================================
+   INTEREST CARDS
+========================================= */
+
+.about-interest-grid {
+  width: 100%;
+  max-width: 1160px;
+  margin: 85px auto 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  align-items: stretch;
+}
+
+.about-interest-grid .about-card {
+  min-height: 390px;
+  padding: 42px 27px;
+}
+
+.about-interest-grid .about-card-title {
+  min-height: 60px;
+}
+
+.about-interest-grid .about-card-description {
+  margin-top: 20px;
+}
+
+.about-card-decoration {
+  position: relative;
+  margin-top: auto;
+}
+
+/* =========================================
+   PERSONAL PHILOSOPHY
+========================================= */
+
+.about-philosophy {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 560px;
+  padding: 150px 24px;
+  overflow: hidden;
+  border-top: 1px solid rgba(185, 160, 245, 0.12);
+  text-align: center;
+}
+
+.about-philosophy::before {
+  content: "";
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: rgba(139, 110, 213, 0.1);
+  filter: blur(140px);
+}
+
+.about-philosophy-content {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.about-philosophy h2 {
+  margin: 35px 0 0;
+  font-size: clamp(32px, 5vw, 58px);
+  font-weight: 300;
+  line-height: 1.65;
+  letter-spacing: -0.025em;
+}
+
+.about-philosophy h2 span {
+  color: #B9A0F5;
+}
+
+.about-philosophy-content > p:last-child {
+  margin: 30px 0 0;
+  color: #8F879F;
+  font-size: 14px;
+  line-height: 2;
+}
+
+/* =========================================
+   RESPONSIVE LAYOUT
+========================================= */
+
+@media (max-width: 900px) {
+  .about-journey-grid {
+    max-width: 650px;
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .about-interest-grid {
+    max-width: 650px;
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .about-interest-grid .about-card {
+    min-height: 340px;
+  }
+
+  .about-card {
+    min-height: 390px;
+  }
+}
+
+@media (max-width: 640px) {
+  .about-intro {
+    padding: 125px 22px 115px;
+  }
+
+  .about-section {
+    padding: 105px 22px;
+  }
+
+  .about-section-label {
+    gap: 9px;
+    font-size: 8px;
+    letter-spacing: 0.22em;
+  }
+
+  .about-section-label span {
+    width: 18px;
+  }
+
+  .about-intro-description {
+    margin-top: 28px;
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  .about-intro-secondary {
+    margin-top: 20px;
+    font-size: 13px;
+    line-height: 1.9;
+  }
+
+  .about-actions {
+    gap: 12px;
+  }
+
+  .about-primary-button,
+  .about-secondary-button {
+    padding: 14px 19px;
+    font-size: 12px;
+  }
+
+  .about-portrait {
+    max-width: 285px;
+    margin-top: 85px;
+  }
+
+  .about-section-heading h2 {
+    font-size: 36px;
+    line-height: 1.35;
+  }
+
+  .about-section-heading > p:last-child {
+    font-size: 13px;
+    line-height: 1.9;
+  }
+
+  .about-journey-grid,
+  .about-interest-grid {
+    margin-top: 55px;
+    gap: 24px;
+  }
+
+  .about-card,
+  .about-interest-grid .about-card {
+    min-height: 370px;
+    padding: 38px 25px;
+  }
+
+  .about-card-description {
+    font-size: 12px;
+    line-height: 1.9;
+  }
+
+  .about-philosophy {
+    min-height: 460px;
+    padding: 110px 22px;
+  }
+
+  .about-philosophy h2 {
+    font-size: 32px;
+    line-height: 1.7;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .about-card,
+  .about-portrait-frame,
+  .about-primary-button,
+  .about-secondary-button {
+    transition: none;
+  }
+}

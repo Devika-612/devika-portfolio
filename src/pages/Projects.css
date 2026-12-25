@@ -1,0 +1,435 @@
+/* =====================================
+   PROJECTS PAGE
+===================================== */
+
+.projects-page {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  color: var(--white, #F7F4FF);
+  background: transparent;
+  overflow: hidden;
+}
+
+.projects-page * {
+  box-sizing: border-box;
+}
+
+/* =====================================
+   SECTION LABEL
+===================================== */
+
+.projects-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  color: var(--lavender, #B9A0F5);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.25em;
+  text-align: center;
+  margin-bottom: 27px;
+}
+
+.projects-label span {
+  width: 27px;
+  height: 1px;
+  background: var(--lavender, #B9A0F5);
+  opacity: 0.65;
+}
+
+/* =====================================
+   INTRODUCTION
+===================================== */
+
+.projects-intro {
+  position: relative;
+  z-index: 1;
+  min-height: 72vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 150px 25px 100px;
+  text-align: center;
+}
+
+.projects-intro > div {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.projects-intro h1 {
+  font-size: clamp(3rem, 7vw, 6rem);
+  line-height: 1.12;
+  font-weight: 600;
+  letter-spacing: -0.055em;
+  margin: 0 0 30px;
+}
+
+.projects-intro h1 span,
+.projects-section-heading h2 span,
+.projects-ending h2 span {
+  color: var(--lavender, #B9A0F5);
+}
+
+.projects-intro > div > p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: var(--grey, #A8A1B5);
+  font-size: 1rem;
+  line-height: 1.95;
+}
+
+.projects-intro-count {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 45px;
+}
+
+.projects-intro-count span {
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--lavender, #B9A0F5);
+}
+
+.projects-intro-count p {
+  font-size: 0.67rem;
+  letter-spacing: 0.2em;
+  color: var(--grey, #A8A1B5);
+}
+
+/* =====================================
+   SECTION HEADINGS
+===================================== */
+
+.projects-section,
+.experience-section {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  padding: 100px 7%;
+}
+
+.projects-section-heading {
+  max-width: 750px;
+  margin: 0 auto 75px;
+  text-align: center;
+}
+
+.projects-section-heading h2 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+  margin: 0 0 23px;
+}
+
+.projects-section-heading > p {
+  max-width: 620px;
+  margin: 0 auto;
+  color: var(--grey, #A8A1B5);
+  font-size: 0.95rem;
+  line-height: 1.9;
+}
+
+/* =====================================
+   PROJECT GRID
+===================================== */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* =====================================
+   PROJECT CARDS
+===================================== */
+
+.projects-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 410px;
+  padding: 35px;
+  border: 1px solid rgba(185, 160, 245, 0.15);
+  border-radius: 23px;
+  background: rgba(27, 23, 38, 0.76);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  transition:
+    border-color 0.35s ease,
+    box-shadow 0.35s ease,
+    background 0.35s ease;
+}
+
+.projects-card:hover {
+  border-color: rgba(185, 160, 245, 0.55);
+  background: rgba(35, 28, 50, 0.88);
+  box-shadow: 0 15px 45px rgba(139, 110, 213, 0.13);
+}
+
+.project-card-top,
+.experience-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.project-number {
+  color: var(--lavender, #B9A0F5);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+
+.project-category {
+  color: var(--grey, #A8A1B5);
+  font-size: 0.63rem;
+  letter-spacing: 0.15em;
+  text-align: right;
+}
+
+.project-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 53px;
+  height: 53px;
+  margin: 34px 0 23px;
+  color: var(--light-lavender, #D9C9FF);
+  background: rgba(185, 160, 245, 0.1);
+  border: 1px solid rgba(185, 160, 245, 0.19);
+  border-radius: 15px;
+}
+
+.projects-card h3 {
+  color: var(--white, #F7F4FF);
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0 0 15px;
+  line-height: 1.4;
+}
+
+.project-description {
+  color: var(--grey, #A8A1B5);
+  font-size: 0.88rem;
+  line-height: 1.85;
+  margin: 0 0 28px;
+}
+
+/* =====================================
+   TECHNOLOGY CHIPS
+===================================== */
+
+.project-tech {
+  margin-top: auto;
+}
+
+.project-tech > p {
+  color: var(--lavender, #B9A0F5);
+  font-size: 0.64rem;
+  letter-spacing: 0.19em;
+  margin: 0 0 14px;
+}
+
+.project-tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.project-tech-list span {
+  padding: 8px 12px;
+  border: 1px solid rgba(185, 160, 245, 0.15);
+  border-radius: 30px;
+  background: rgba(185, 160, 245, 0.07);
+  color: var(--light-lavender, #D9C9FF);
+  font-size: 0.7rem;
+  transition: all 0.3s ease;
+}
+
+.projects-card:hover .project-tech-list span {
+  border-color: rgba(185, 160, 245, 0.3);
+}
+
+/* =====================================
+   GITHUB FOOTER
+===================================== */
+
+.project-card-footer {
+  display: flex;
+  align-items: center;
+  margin-top: 27px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(185, 160, 245, 0.12);
+}
+
+.project-github-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--light-lavender, #D9C9FF);
+  font-size: 0.82rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.project-github-link:hover {
+  color: white;
+  gap: 14px;
+}
+
+.project-private-label {
+  color: var(--grey, #A8A1B5);
+  font-size: 0.78rem;
+}
+
+/* =====================================
+   EXPERIENCE
+===================================== */
+
+.experience-section {
+  padding-top: 110px;
+}
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.experience-card {
+  min-height: 360px;
+}
+
+.experience-card-top {
+  margin-bottom: 30px;
+  color: var(--lavender, #B9A0F5);
+}
+
+.experience-card-label {
+  color: var(--lavender, #B9A0F5);
+  font-size: 0.65rem;
+  letter-spacing: 0.17em;
+  margin-bottom: 15px;
+}
+
+.experience-card h3 {
+  margin-bottom: 9px;
+}
+
+.experience-organization {
+  color: var(--lavender, #B9A0F5);
+  font-size: 0.82rem;
+  line-height: 1.7;
+  margin: 0 0 22px;
+}
+
+/* =====================================
+   ENDING
+===================================== */
+
+.projects-ending {
+  position: relative;
+  z-index: 1;
+  padding: 120px 25px 140px;
+  text-align: center;
+}
+
+.projects-ending h2 {
+  font-size: clamp(2.7rem, 5vw, 4.5rem);
+  line-height: 1.2;
+  letter-spacing: -0.045em;
+  margin: 0 0 25px;
+}
+
+.projects-ending > div > p {
+  color: var(--grey, #A8A1B5);
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+  .projects-section,
+  .experience-section {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .projects-grid,
+  .experience-grid {
+    gap: 23px;
+  }
+
+  .projects-card {
+    padding: 27px;
+  }
+}
+
+@media (max-width: 650px) {
+  .projects-intro {
+    min-height: auto;
+    padding: 135px 22px 90px;
+  }
+
+  .projects-intro h1 {
+    font-size: clamp(2.8rem, 12vw, 4.2rem);
+  }
+
+  .projects-intro > div > p {
+    font-size: 0.9rem;
+  }
+
+  .projects-section,
+  .experience-section {
+    padding: 75px 20px;
+  }
+
+  .projects-section-heading {
+    margin-bottom: 48px;
+  }
+
+  .projects-section-heading h2 {
+    font-size: 2.6rem;
+  }
+
+  .projects-grid,
+  .experience-grid {
+    grid-template-columns: 1fr;
+    gap: 23px;
+  }
+
+  .projects-card {
+    min-height: 0;
+    padding: 27px;
+  }
+
+  .projects-ending {
+    padding: 90px 20px 110px;
+  }
+
+  .projects-ending h2 {
+    font-size: 2.8rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .projects-card,
+  .project-tech-list span,
+  .project-github-link {
+    transition: none;
+  }
+}
